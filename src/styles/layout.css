@@ -1,0 +1,43 @@
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--background);
+  color: var(--text);
+  font: 400 14px/1.5 var(--sans);
+}
+
+.frame { width: min(100% - 64px, 1280px); margin-inline: auto; }
+.topbar { background: var(--surface); border-bottom: 1px solid var(--border); }
+.header-inner { min-height: 62px; display: flex; align-items: center; gap: 42px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; white-space: nowrap; font-size: 16px; font-weight: 680; letter-spacing: -.025em; }
+.brand img { flex: none; }
+.top-nav { display: flex; align-self: stretch; gap: 26px; }
+.top-nav a { position: relative; display: flex; align-items: center; font-size: 13px; font-weight: 550; color: var(--secondary); }
+.top-nav a:hover, .top-nav [aria-current] { color: var(--text); }
+.top-nav [aria-current]::after { position: absolute; inset: auto 0 -1px; border-bottom: 2px solid var(--accent); content: ''; }
+
+.workspace { flex: 1; display: grid; grid-template-columns: 220px minmax(0, 1fr); }
+.sidebar { border-right: 1px solid var(--line); padding: 31px 17px 30px 0; }
+.content { min-width: 0; padding: 29px 0 30px 32px; }
+.breadcrumb { display: flex; align-items: center; gap: 8px; color: var(--secondary); font-size: 12px; }
+.breadcrumb > :last-child { color: #b8bcc5; }
+.breadcrumb svg { width: 14px; height: 14px; }
+.breadcrumb [data-icon='chevron-right'] { color: var(--muted); }
+.page-heading { margin: 14px 0 23px; }
+h1 { font-size: 30px; line-height: 1.18; letter-spacing: -.04em; font-weight: 665; }
+.page-heading p { color: var(--secondary); margin-top: 7px; font-size: 13px; }
+
+.footer { background: var(--surface); border-top: 1px solid var(--border); }
+.footer-inner { min-height: 58px; display: flex; align-items: center; gap: 26px; color: var(--secondary); font-size: 12px; }
+.footer-brand { display: flex; align-items: center; gap: 15px; }
+.footer-brand strong { color: var(--text); font-weight: 620; }
+.footer-brand a:hover { color: var(--accent); }
+#repository-update { margin-left: auto; }
+
+.about { flex: 1; max-width: 800px; padding-block: 35px 48px; }
+.about-panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+.about-panel section { padding: 20px 24px; }
+.about-panel section + section { border-top: 1px solid var(--line); }
+.about-panel h2 { font-size: 15px; font-weight: 630; margin-bottom: 5px; }
+.about-panel p { color: var(--secondary); max-width: 70ch; }

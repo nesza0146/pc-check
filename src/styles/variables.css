@@ -1,0 +1,19 @@
+:root {
+  color-scheme: dark;
+  --background: #101113;
+  --surface: #151619;
+  --elevated: #1b1d21;
+  --hover: #22252a;
+  --border: #2b2e34;
+  --line: #24262b;
+  --text: #e8e9ed;
+  --secondary: #92969f;
+  --muted: #626771;
+  --accent: #6d9eff;
+  --success: #4caf80;
+  --warning: #d6a34a;
+  --error: #d96161;
+  --radius: 5px;
+  --sans: 'Inter Variable', 'Segoe UI', sans-serif;
+  --mono: 'JetBrains Mono', Consolas, monospace;
+}

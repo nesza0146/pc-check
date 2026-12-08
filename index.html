@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A collection of Windows forensic, memory analysis and Minecraft screenshare utilities.">
+    <meta name="theme-color" content="#101113">
+    <meta name="referrer" content="no-referrer">
+    <title>PC Check — Screenshare Tools</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to tools</a>
+    <header class="topbar">
+      <div class="frame header-inner">
+        <a class="brand" href="./index.html"><img src="/assets/logo.svg" width="36" height="36" alt=""> PC Check</a>
+        <nav class="top-nav" aria-label="Main navigation">
+          <a href="./index.html" aria-current="page">Tools</a>
+          <a href="./about.html">About</a>
+        </nav>
+        <div class="search" role="search">
+          <span data-icon="search"></span>
+          <input type="search" id="search" aria-label="Search tools" placeholder="Search tools…" autocomplete="off" spellcheck="false" disabled>
+          <kbd id="search-key">Ctrl K</kbd>
+          <button type="button" class="icon-button clear-search" id="clear-search" aria-label="Clear search" title="Clear search" data-icon="x" hidden></button>
+        </div>
+      </div>
+    </header>
+
+    <div class="frame workspace">
+      <aside class="sidebar">
+        <p class="eyebrow sidebar-label">Categories</p>
+        <nav id="categories" aria-label="Tool categories"></nav>
+        <div class="sidebar-note">
+          <span data-icon="shield-check"></span>
+          <div><strong>Authorized use only</strong><p>Get the owner's permission before inspecting a device.</p></div>
+        </div>
+      </aside>
+      <main id="main" class="content" tabindex="-1">
+        <div class="breadcrumb"><span data-icon="folder"></span> Directory <span data-icon="chevron-right"></span> <span id="breadcrumb-category">All Tools</span></div>
+        <div class="page-heading">
+          <h1 id="category-heading">All Tools</h1>
+          <p>Windows inspection, forensic analysis and Minecraft screenshare utilities.</p>
+        </div>
+        <div class="catalog" id="catalog">
+          <div class="toolbar">
+            <label class="select-control mobile-category">
+              <span class="sr-only">Category</span><span data-icon="layout-grid"></span>
+              <select id="mobile-category" disabled></select><span data-icon="chevron-down"></span>
+            </label>
+            <div class="result-count" id="results" role="status">Loading directory…</div>
+            <div class="toolbar-controls">
+              <label class="availability"><input type="checkbox" id="available-only" disabled> Available only</label>
+              <label class="select-control">
+                <span data-icon="arrow-down-up"></span><span class="sr-only">Sort tools</span>
+                <select id="sort" disabled>
+                  <option value="directory">Directory order</option>
+                  <option value="name">Name A–Z</option>
+                  <option value="size">File size</option>
+                  <option value="recent">Recently added</option>
+                </select>
+                <span data-icon="chevron-down"></span>
+              </label>
+            </div>
+          </div>
+          <div class="directory">
+            <table aria-label="Software directory">
+              <thead><tr><th scope="col">Application</th><th scope="col" class="metadata">Version</th><th scope="col" class="metadata">Size</th><th scope="col" class="metadata">Type</th><th scope="col" class="action-heading">Actions</th></tr></thead>
+              <tbody id="directory"></tbody>
+            </table>
+            <div id="empty" class="empty" hidden>
+              <span data-icon="search"></span>
+              <strong id="empty-title">No tools match</strong>
+              <p id="empty-message">Try another search or clear the current filters.</p>
+              <button type="button" class="button secondary" id="reset-filters">Reset filters</button>
+            </div>
+          </div>
+        </div>
+        <div class="directory-note"><span data-icon="fingerprint"></span><p>Open a tool’s details for its source and SHA-256 checksum when hosted here.</p></div>
+        <noscript><p>Enable JavaScript to search and browse the directory, or view the <a href="./tools.json">application manifest</a>.</p></noscript>
+      </main>
+    </div>
+    <footer class="footer"><div class="frame footer-inner">
+      <div class="footer-brand"><strong>PC Check</strong><a href="./about.html">About</a></div>
+      <p>For authorized inspections only.</p>
+      <p id="repository-update" hidden>Updated <time></time></p>
+    </div></footer>
+    <div id="notification" class="notification" role="status" aria-atomic="true"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

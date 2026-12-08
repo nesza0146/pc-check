@@ -1,0 +1,64 @@
+@media (max-width: 1050px) {
+  .frame { width: calc(100% - 40px); }
+  .workspace { grid-template-columns: 198px minmax(0, 1fr); }
+  .content { padding-left: 20px; }
+  .directory th:nth-child(2) { width: 86px; }
+  .directory th:nth-child(3) { width: 76px; }
+  .directory th:nth-child(4) { width: 58px; }
+  .directory .action-heading { width: 153px; }
+  .directory th, .directory td { padding-inline: 8px; }
+}
+
+@media (max-width: 840px) {
+  .workspace { display: block; }
+  .sidebar { display: none; }
+  .content { padding: 23px 0 28px; }
+  .mobile-category { display: inline-flex; }
+  .toolbar { flex-wrap: wrap; }
+  .toolbar-controls { margin-left: auto; }
+}
+
+@media (max-width: 620px) {
+  .frame { width: calc(100% - 28px); }
+  .header-inner { display: grid; grid-template-columns: 1fr auto; gap: 0 20px; padding-bottom: 10px; }
+  .brand { min-height: 54px; }
+  .brand img { width: 32px; height: 32px; }
+  .top-nav { gap: 20px; }
+  .top-nav [aria-current]::after { inset-inline: 0; bottom: 7px; }
+  .search { grid-column: 1 / -1; width: 100%; height: 40px; }
+  .search input { font-size: 16px; }
+  .search kbd { display: none; }
+  .page-heading { margin-bottom: 16px; }
+  h1 { font-size: 26px; }
+  .toolbar { display: grid; grid-template-columns: auto minmax(0, 1fr); padding: 10px; gap: 9px; }
+  .mobile-category { grid-column: 1 / -1; }
+  .result-count { padding-left: 1px; }
+  .toolbar-controls { min-width: 0; gap: 8px; }
+  .select-control select { min-height: 38px; }
+  .directory .metadata { display: none; }
+  .directory th:first-child, .directory td:first-child { padding-left: 10px; }
+  .directory .action-heading { width: 142px; }
+  .tool-identity { gap: 8px; padding-block: 9px; }
+  .app-icon { flex-basis: 30px; height: 30px; }
+  .app-icon img { width: 23px; height: 23px; }
+  .tool-description { display: none; }
+  .tool-row td { height: 63px; }
+  .row-actions { gap: 5px; }
+  .primary-action { width: 84px; }
+  .primary-action .button { padding-inline: 5px; }
+  .button, .details-toggle { min-height: 42px; }
+  .details-toggle { width: 38px; }
+  .detail-content { padding: 12px; }
+  .detail-content dl { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 12px; }
+  .footer-inner { flex-wrap: wrap; column-gap: 14px; row-gap: 4px; padding-block: 10px; }
+  #repository-update { margin-left: 0; }
+  .about-panel section { padding: 14px 16px; }
+}
+
+@media (max-width: 385px) {
+  .toolbar { grid-template-columns: minmax(0, 1fr); }
+  .toolbar-controls { margin-left: 0; justify-content: space-between; }
+  .directory .action-heading { width: 134px; }
+  .primary-action { width: 77px; }
+  .tool-name { font-size: 12px; }
+}

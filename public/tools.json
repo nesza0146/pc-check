@@ -1,0 +1,238 @@
+{
+  "categories": [
+    {
+      "id": "process-analysis",
+      "name": "Process Analysis"
+    },
+    {
+      "id": "file-analysis",
+      "name": "File Analysis"
+    },
+    {
+      "id": "windows-forensics",
+      "name": "Windows Forensics"
+    },
+    {
+      "id": "custom-utilities",
+      "name": "Custom Utilities"
+    }
+  ],
+  "tools": [
+    {
+      "id": "process-explorer",
+      "addedAt": "2026-12-07",
+      "publisherOnly": true,
+      "glyph": "activity",
+      "name": "Process Explorer",
+      "description": "Inspect running processes, handles, loaded DLLs and digital signatures.",
+      "category": "process-analysis",
+      "developer": "Microsoft Sysinternals",
+      "platform": "Windows",
+      "license": "Microsoft Sysinternals Software License Terms",
+      "website": "https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer",
+      "aliases": [
+        "processexplorer",
+        "procexp"
+      ],
+      "downloads": [
+        {
+          "path": "https://download.sysinternals.com/files/ProcessExplorer.zip",
+          "filename": "ProcessExplorer.zip",
+          "direct": true,
+          "downloadType": "external",
+          "extension": "zip",
+          "size": null,
+          "sha256": null,
+          "available": true,
+          "displaySize": null
+        }
+      ],
+      "available": true
+    },
+    {
+      "id": "process-monitor",
+      "addedAt": "2026-12-07",
+      "publisherOnly": true,
+      "glyph": "list-filter",
+      "name": "Process Monitor",
+      "description": "Monitor filesystem, registry and process activity.",
+      "category": "process-analysis",
+      "developer": "Microsoft Sysinternals",
+      "platform": "Windows",
+      "license": "Microsoft Sysinternals Software License Terms",
+      "website": "https://learn.microsoft.com/en-us/sysinternals/downloads/procmon",
+      "aliases": [
+        "processmonitor",
+        "procmon"
+      ],
+      "downloads": [
+        {
+          "path": "https://download.sysinternals.com/files/ProcessMonitor.zip",
+          "filename": "ProcessMonitor.zip",
+          "direct": true,
+          "downloadType": "external",
+          "extension": "zip",
+          "size": null,
+          "sha256": null,
+          "available": true,
+          "displaySize": null
+        }
+      ],
+      "available": true
+    },
+    {
+      "id": "autoruns",
+      "addedAt": "2026-12-07",
+      "publisherOnly": true,
+      "glyph": "power",
+      "name": "Autoruns",
+      "description": "Inspect startup applications, services and automatically loaded components.",
+      "category": "process-analysis",
+      "developer": "Microsoft Sysinternals",
+      "platform": "Windows",
+      "license": "Microsoft Sysinternals Software License Terms",
+      "website": "https://learn.microsoft.com/en-us/sysinternals/downloads/autoruns",
+      "aliases": [
+        "autoruns",
+        "autorunsc"
+      ],
+      "downloads": [
+        {
+          "path": "https://download.sysinternals.com/files/Autoruns.zip",
+          "filename": "Autoruns.zip",
+          "direct": true,
+          "downloadType": "external",
+          "extension": "zip",
+          "size": null,
+          "sha256": null,
+          "available": true,
+          "displaySize": null
+        }
+      ],
+      "available": true
+    },
+    {
+      "id": "everything",
+      "name": "Everything",
+      "description": "High-performance Windows file and directory searching.",
+      "category": "file-analysis",
+      "developer": "voidtools",
+      "license": "Everything license and bundled PCRE notices",
+      "platform": "Windows",
+      "icon": "assets/icons/everything.ico",
+      "website": "https://www.voidtools.com/",
+      "aliases": [
+        "everything"
+      ],
+      "packageMetadata": {
+        "Everything-1.4.1.1032.x86-Setup.exe": {
+          "version": "1.4.1.1032",
+          "architecture": "x86"
+        }
+      },
+      "downloads": [
+        {
+          "filename": "Everything-1.4.1.1032.x86-Setup.exe",
+          "path": "files/everything/Everything-1.4.1.1032.x86-Setup.exe",
+          "downloadType": "local",
+          "addedAt": "2026-12-07",
+          "version": "1.4.1.1032",
+          "architecture": "x86",
+          "extension": "exe",
+          "size": 1901912,
+          "sha256": "781a31b440045219752a1bb40fbd204b1d96964d4bf56af01b18e3d549b037aa",
+          "available": true,
+          "displaySize": "1.9 MB"
+        }
+      ],
+      "available": true
+    },
+    {
+      "id": "executed-programs-list",
+      "name": "ExecutedProgramsList",
+      "description": "Inspect available Windows program execution artifacts.",
+      "icon": "assets/icons/executedprogramslist.png",
+      "category": "windows-forensics",
+      "developer": "NirSoft",
+      "license": "NirSoft freeware",
+      "platform": "Windows",
+      "website": "https://www.nirsoft.net/utils/executed_programs_list.html",
+      "aliases": [
+        "executedprogramslist"
+      ],
+      "downloads": [
+        {
+          "filename": "executedprogramslist.zip",
+          "path": "files/executed-programs-list/executedprogramslist.zip",
+          "downloadType": "local",
+          "addedAt": "2026-12-07",
+          "version": null,
+          "architecture": null,
+          "extension": "zip",
+          "size": 50163,
+          "sha256": "359f4b27c4bca018e51cc3ceca5c3ae8f70c004f384949ad24822ecf5cefbf40",
+          "available": true,
+          "displaySize": "50.16 KB"
+        }
+      ],
+      "available": true
+    },
+    {
+      "id": "last-activity-view",
+      "name": "LastActivityView",
+      "description": "Review recorded Windows activity.",
+      "icon": "assets/icons/lastactivityview.png",
+      "category": "windows-forensics",
+      "developer": "NirSoft",
+      "license": "NirSoft freeware",
+      "platform": "Windows",
+      "website": "https://www.nirsoft.net/utils/computer_activity_view.html",
+      "aliases": [
+        "lastactivityview"
+      ],
+      "downloads": [
+        {
+          "filename": "lastactivityview.zip",
+          "path": "files/last-activity-view/lastactivityview.zip",
+          "downloadType": "local",
+          "addedAt": "2026-12-07",
+          "version": null,
+          "architecture": null,
+          "extension": "zip",
+          "size": 89801,
+          "sha256": "09976fd76ae40a608f424655cda82b2be77c426c88ea95af78378b47630397bf",
+          "available": true,
+          "displaySize": "89.8 KB"
+        }
+      ],
+      "available": true
+    },
+    {
+      "id": "minecraft-memory-scanner",
+      "name": "Minecraft Memory Scanner",
+      "description": "Inspect Minecraft Java process memory with authorization.",
+      "fullDescription": "A native Windows utility for authorized Minecraft Java process inspection, memory dumping and readable string extraction.",
+      "category": "custom-utilities",
+      "platform": "Windows",
+      "aliases": [
+        "minecraftmemoryscanner"
+      ],
+      "downloads": [
+        {
+          "filename": "MinecraftMemoryScanner-Setup.exe",
+          "path": "files/minecraft-memory-scanner/MinecraftMemoryScanner-Setup.exe",
+          "downloadType": "local",
+          "addedAt": "2026-12-07",
+          "version": null,
+          "architecture": null,
+          "extension": "exe",
+          "size": 972800,
+          "sha256": "03ef73118b3ae41884c04f8ecebd9327eef993e8710549e50ce2ae760486b02d",
+          "available": true,
+          "displaySize": "972.8 KB"
+        }
+      ],
+      "available": true
+    }
+  ]
+}
